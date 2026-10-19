@@ -1,6 +1,11 @@
 ### 0.1.4
 
 
+
+
+
+
+
 * Raised the minimum required `mulle-rbtree` version to 0.2.1 in the generated version check
 * Updated API documentation to reflect the new dependency requirement
 
