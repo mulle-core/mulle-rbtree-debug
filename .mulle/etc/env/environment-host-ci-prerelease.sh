@@ -1,37 +1,55 @@
 #
-# mulle-rbtree nodetype: ${MULLE__RBTREE_NODETYPE:-tar}
+# mulle-allocator nodetype: ${MULLE__ALLOCATOR_NODETYPE:-tar}
 #
-export MULLE__RBTREE_NODETYPE="git"
+export MULLE__ALLOCATOR_NODETYPE="git"
 
 
 #
-# mulle-rbtree url: ${MULLE__RBTREE_URL:-https://github.com/mulle-c/mulle-rbtree/archive/${MULLE_TAG}.tar.gz}
+# mulle-allocator url: ${MULLE__ALLOCATOR_URL:-https://github.com/mulle-c/mulle-allocator/archive/${MULLE_TAG}.tar.gz}
 #
-export MULLE__RBTREE_URL="https://github.com/mulle-c/mulle-rbtree.git"
+export MULLE__ALLOCATOR_URL="https://github.com/mulle-c/mulle-allocator.git"
 
 
 #
-# mulle-rbtree branch: ${MULLE__RBTREE_BRANCH}
+# mulle-allocator branch: ${MULLE__ALLOCATOR_BRANCH}
 #
-export MULLE__RBTREE_BRANCH="prerelease"
+export MULLE__ALLOCATOR_BRANCH="prerelease"
 
 
 #
-# mulle-storage nodetype: ${MULLE__STORAGE_NODETYPE:-tar}
+# mulle-buffer nodetype: ${MULLE__BUFFER_NODETYPE:-tar}
 #
-export MULLE__STORAGE_NODETYPE="git"
+export MULLE__BUFFER_NODETYPE="git"
 
 
 #
-# mulle-storage url: ${MULLE__STORAGE_URL:-https://github.com/mulle-c/mulle-storage/archive/${MULLE_TAG}.tar.gz}
+# mulle-buffer url: ${MULLE__BUFFER_URL:-https://github.com/mulle-c/mulle-buffer/archive/${MULLE_TAG}.tar.gz}
 #
-export MULLE__STORAGE_URL="https://github.com/mulle-c/mulle-storage.git"
+export MULLE__BUFFER_URL="https://github.com/mulle-c/mulle-buffer.git"
 
 
 #
-# mulle-storage branch: ${MULLE__STORAGE_BRANCH}
+# mulle-buffer branch: ${MULLE__BUFFER_BRANCH}
 #
-export MULLE__STORAGE_BRANCH="prerelease"
+export MULLE__BUFFER_BRANCH="prerelease"
+
+
+#
+# mulle-c11 nodetype: ${MULLE__C11_NODETYPE:-tar}
+#
+export MULLE__C11_NODETYPE="git"
+
+
+#
+# mulle-c11 url: ${MULLE__C11_URL:-https://github.com/mulle-c/mulle-c11/archive/${MULLE_TAG}.tar.gz}
+#
+export MULLE__C11_URL="https://github.com/mulle-c/mulle-c11.git"
+
+
+#
+# mulle-c11 branch: ${MULLE__C11_BRANCH}
+#
+export MULLE__C11_BRANCH="prerelease"
 
 
 #
@@ -53,24 +71,6 @@ export MULLE__CONTAINER_BRANCH="prerelease"
 
 
 #
-# mulle-allocator nodetype: ${MULLE__ALLOCATOR_NODETYPE:-tar}
-#
-export MULLE__ALLOCATOR_NODETYPE="git"
-
-
-#
-# mulle-allocator url: ${MULLE__ALLOCATOR_URL:-https://github.com/mulle-c/mulle-allocator/archive/${MULLE_TAG}.tar.gz}
-#
-export MULLE__ALLOCATOR_URL="https://github.com/mulle-c/mulle-allocator.git"
-
-
-#
-# mulle-allocator branch: ${MULLE__ALLOCATOR_BRANCH}
-#
-export MULLE__ALLOCATOR_BRANCH="prerelease"
-
-
-#
 # mulle-data nodetype: ${MULLE__DATA_NODETYPE:-tar}
 #
 export MULLE__DATA_NODETYPE="git"
@@ -86,6 +86,24 @@ export MULLE__DATA_URL="https://github.com/mulle-c/mulle-data.git"
 # mulle-data branch: ${MULLE__DATA_BRANCH}
 #
 export MULLE__DATA_BRANCH="prerelease"
+
+
+#
+# mulle-dtostr nodetype: ${MULLE__DTOSTR_NODETYPE:-tar}
+#
+export MULLE__DTOSTR_NODETYPE="git"
+
+
+#
+# mulle-dtostr url: ${MULLE__DTOSTR_URL:-https://github.com/mulle-core/mulle-dtostr/archive/${MULLE_TAG}.tar.gz}
+#
+export MULLE__DTOSTR_URL="https://github.com/mulle-core/mulle-dtostr.git"
+
+
+#
+# mulle-dtostr branch: ${MULLE__DTOSTR_BRANCH}
+#
+export MULLE__DTOSTR_BRANCH="prerelease"
 
 
 #
@@ -107,6 +125,24 @@ export MULLE__FPRINTF_BRANCH="prerelease"
 
 
 #
+# mulle-rbtree nodetype: ${MULLE__RBTREE_NODETYPE:-tar}
+#
+export MULLE__RBTREE_NODETYPE="git"
+
+
+#
+# mulle-rbtree url: ${MULLE__RBTREE_URL:-https://github.com/mulle-c/mulle-rbtree/archive/${MULLE_TAG}.tar.gz}
+#
+export MULLE__RBTREE_URL="https://github.com/mulle-c/mulle-rbtree.git"
+
+
+#
+# mulle-rbtree branch: ${MULLE__RBTREE_BRANCH}
+#
+export MULLE__RBTREE_BRANCH="prerelease"
+
+
+#
 # mulle-sprintf nodetype: ${MULLE__SPRINTF_NODETYPE:-tar}
 #
 export MULLE__SPRINTF_NODETYPE="git"
@@ -125,21 +161,39 @@ export MULLE__SPRINTF_BRANCH="prerelease"
 
 
 #
-# mulle-buffer nodetype: ${MULLE__BUFFER_NODETYPE:-tar}
+# mulle-storage nodetype: ${MULLE__STORAGE_NODETYPE:-tar}
 #
-export MULLE__BUFFER_NODETYPE="git"
+export MULLE__STORAGE_NODETYPE="git"
 
 
 #
-# mulle-buffer url: ${MULLE__BUFFER_URL:-https://github.com/mulle-c/mulle-buffer/archive/${MULLE_TAG}.tar.gz}
+# mulle-storage url: ${MULLE__STORAGE_URL:-https://github.com/mulle-c/mulle-storage/archive/${MULLE_TAG}.tar.gz}
 #
-export MULLE__BUFFER_URL="https://github.com/mulle-c/mulle-buffer.git"
+export MULLE__STORAGE_URL="https://github.com/mulle-c/mulle-storage.git"
 
 
 #
-# mulle-buffer branch: ${MULLE__BUFFER_BRANCH}
+# mulle-storage branch: ${MULLE__STORAGE_BRANCH}
 #
-export MULLE__BUFFER_BRANCH="prerelease"
+export MULLE__STORAGE_BRANCH="prerelease"
+
+
+#
+# mulle-thread nodetype: ${MULLE__THREAD_NODETYPE:-tar}
+#
+export MULLE__THREAD_NODETYPE="git"
+
+
+#
+# mulle-thread url: ${MULLE__THREAD_URL:-https://github.com/mulle-concurrent/mulle-thread/archive/${MULLE_TAG}.tar.gz}
+#
+export MULLE__THREAD_URL="https://github.com/mulle-concurrent/mulle-thread.git"
+
+
+#
+# mulle-thread branch: ${MULLE__THREAD_BRANCH}
+#
+export MULLE__THREAD_BRANCH="prerelease"
 
 
 #
@@ -176,41 +230,5 @@ export MULLE__VARARG_URL="https://github.com/mulle-c/mulle-vararg.git"
 # mulle-vararg branch: ${MULLE__VARARG_BRANCH}
 #
 export MULLE__VARARG_BRANCH="prerelease"
-
-
-#
-# mulle-thread nodetype: ${MULLE__THREAD_NODETYPE:-tar}
-#
-export MULLE__THREAD_NODETYPE="git"
-
-
-#
-# mulle-thread url: ${MULLE__THREAD_URL:-https://github.com/mulle-concurrent/mulle-thread/archive/${MULLE_TAG}.tar.gz}
-#
-export MULLE__THREAD_URL="https://github.com/mulle-concurrent/mulle-thread.git"
-
-
-#
-# mulle-thread branch: ${MULLE__THREAD_BRANCH}
-#
-export MULLE__THREAD_BRANCH="prerelease"
-
-
-#
-# mulle-dtostr nodetype: ${MULLE__DTOSTR_NODETYPE:-tar}
-#
-export MULLE__DTOSTR_NODETYPE="git"
-
-
-#
-# mulle-dtostr url: ${MULLE__DTOSTR_URL:-https://github.com/mulle-core/mulle-dtostr/archive/${MULLE_TAG}.tar.gz}
-#
-export MULLE__DTOSTR_URL="https://github.com/mulle-core/mulle-dtostr.git"
-
-
-#
-# mulle-dtostr branch: ${MULLE__DTOSTR_BRANCH}
-#
-export MULLE__DTOSTR_BRANCH="prerelease"
 
 
