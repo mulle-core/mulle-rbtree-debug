@@ -82,3 +82,4 @@ REVIEW.md
 .touch
 *.orig
 *.workspace
+BUGREPORT-*.md
