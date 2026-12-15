@@ -1,6 +1,8 @@
 ### 0.1.4
 
-Various small improvements
+
+* Update the dependency notes in the API table of contents to require ``MULLE__RBTREE_VERSION_MIN`` `(0UL << 20) | (2 << 8) | 2`
+* Record the `mulle-rbtree` requirement bump in the document's shortcut history section
 
 ### 0.1.3
 
